@@ -63,9 +63,9 @@ const DATABASE = {
                         <tr><th>奖项</th><th>名额</th><th>奖品</th></tr>
                     </thead>
                     <tbody>
-                        <tr><td data-label="奖项">一等奖</td><td data-label="名额">1 名</td><td data-label="奖品">AI 贴纸 1 份、证书一份、Opencode 一个月会员 / Deepseek api / GLM api（价值 66）</td></tr>
-                        <tr><td data-label="奖项">二等奖</td><td data-label="名额">2 名</td><td data-label="奖品">AI 贴纸 1 份、证书一份、Kimi GO 一个月会员 / Deepseek API / GLM API（价值 49）</td></tr>
-                        <tr><td data-label="奖项">三等奖</td><td data-label="名额">3 名</td><td data-label="奖品">AI 贴纸 1 份、证书一份、一杯奶茶 / Deepseek API / GLM API / Qoder 首月特惠（价值 20）</td></tr>
+                        <tr><td data-label="奖项">一等奖</td><td data-label="名额">1 名</td><td data-label="奖品">AI 贴纸 1 份、证书一份、Opencode 一个月会员 / Deepseek api / GLM api（价值 66）/迈从G3 办公游戏鼠标</td></tr>
+                        <tr><td data-label="奖项">二等奖</td><td data-label="名额">2 名</td><td data-label="奖品">AI 贴纸 1 份、证书一份、Kimi GO 一个月会员 / Deepseek API / GLM API / Trae 会员 Lite /亚克力手腕托（价值 49）</td></tr>
+                        <tr><td data-label="奖项">三等奖</td><td data-label="名额">3 名</td><td data-label="奖品">AI 贴纸 1 份、证书一份、一杯奶茶 / Deepseek API / GLM API (价值20)</td></tr>
                         <tr><td data-label="奖项">鼓励奖</td><td data-label="名额">全体得分队伍</td><td data-label="奖品">AI 贴纸 1 份、证书 1 份</td></tr>
                     </tbody>
                 </table>

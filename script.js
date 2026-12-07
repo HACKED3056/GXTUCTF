@@ -75,10 +75,15 @@ const DATABASE = {
                 <li><strong>爽吃奖：</strong>赛后抽奖，送魔芋爽 1 盒</li>
             </ul>
         `,
-        // 排行榜数据：已清空。要填真实成绩时按下面的格式追加，页面会自动渲染
-        // （空数组时表格显示 NO DATA 占位行）
+        // 排行榜数据：已填入 2026 赛季真实成绩，页面会自动渲染
+        // 格式：{ rank, name, score }；空数组时表格显示 NO DATA 占位行
         rank: [
-            // { rank: "01", name: "队伍名", score: "13501" },
+            { rank: "01", name: "孩子们", score: "18058" },
+            { rank: "02", name: "就是个队", score: "16940" },
+            { rank: "03", name: "她会不会来对不队", score: "10493" },
+            { rank: "04", name: "xxx", score: "6424" },
+            { rank: "05", name: "感觉要被暴打了", score: "4735" },
+            { rank: "06", name: "哈哈", score: "2508" },
         ]
     }
 };

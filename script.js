@@ -83,7 +83,6 @@ const DATABASE = {
             { rank: "03", name: "她会不会来对不队", score: "10493" },
             { rank: "04", name: "xxx", score: "6424" },
             { rank: "05", name: "感觉要被暴打了", score: "4735" },
-            { rank: "06", name: "哈哈", score: "2508" },
         ]
     }
 };

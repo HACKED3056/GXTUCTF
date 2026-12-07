@@ -25,7 +25,7 @@ const CONFIG = {
 const DATABASE = {
     "2026": {
         // 侧栏与详情标题显示的名称（不改 KEY，年份仍用于数据索引）
-        label: "参赛规则",
+        label: "2026",
         /*
          * 赛事详情：支持 HTML（标题用 <h4>/<h5>，列表 <ul>/<li>，表格照抄下面的结构即可）。
          * 段落、列表、表格的样式在 styles.css 的 .detail-body 里。
